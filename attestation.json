@@ -1,9 +1,9 @@
 {
   "pluginId": "neodex.bulles",
   "repo": "NDesumeur/neodex-plugin-bulles",
-  "version": "1.3.0",
-  "sha256": "a33223c09a039efd932ef11dfec8d47bb69343d139f380db4cd0f1148d9f9da3",
-  "approvedAt": "2026-11-25T17:16:40.612Z",
+  "version": "1.3.1",
+  "sha256": "0d109fe93d7f23e90b3ade78b050943f85ee507295f65888b8ffb09f58728b84",
+  "approvedAt": "2026-12-03T13:21:53.916Z",
   "neobase": ">=4.0.0",
-  "signature": "2gwenu5X7sB7FZmiFe3dRuXLjZxWrA9URjlfG1c6T89cKsoNU/9Jsw1fza/BZRVpOvtIGCgCPDuVqr+JVLVKAw=="
+  "signature": "QeNyV/Jv6guq+9zVhqf71/RlJ0yQhwgC9u7+Fb10hgmkTaSlsBCFBGVfPjlYkbKKsjG4LNBTID63hTD772ohCQ=="
 }
